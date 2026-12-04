@@ -22,6 +22,6 @@ git push -u origin main
 #    Source : Deploy from a branch  |  Branch : main /(root) -> Save
 
 # 5. After 1-2 minutes the site is live at
-#    https://rahulkakwani.github.io/techfest-2026/
+#    
 
 # 6. Verify : open the URL, test all links and check the page on mobile and desktop
