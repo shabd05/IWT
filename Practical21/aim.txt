@@ -1,0 +1,17 @@
+Practical No.: 21
+File: Practical_21.html
+
+Aim:
+To optimise a website for performance.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+An event page that follows performance practices: minified external CSS (style.min.css), lazy-loaded images, responsive images using srcset and sizes, explicit image width/height to avoid layout shift, and a meta description.
+
+Concepts Used:
+CSS minification, loading=lazy, srcset/sizes, width/height attributes, meta description, responsive layout
+
+How to Run:
+Open Practical_21.html in a web browser (keep the other files in this folder alongside it).
