@@ -1,0 +1,17 @@
+Practical No.: 11
+File: Practical_11.html
+
+Aim:
+To apply CSS using inline, internal and external methods and learn selectors, colours, units and text styling.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A page styled with all three CSS methods. It demonstrates element, class, ID and group selectors, colour formats (name, rgba), units (px, %, em, rem, vw), typography properties and text properties. The external stylesheet is styles.css.
+
+Concepts Used:
+Inline/internal/external CSS, selectors, colours, units, font-family, font-weight, letter-spacing, line-height, text-align, text-transform, text-shadow, text-indent
+
+How to Run:
+Open Practical_11.html in a web browser (keep the other files in this folder alongside it).
