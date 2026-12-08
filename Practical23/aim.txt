@@ -1,0 +1,17 @@
+Practical No.: 23
+File: Practical_23.html
+
+Aim:
+To understand and perform website maintenance tasks.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A maintenance demo page showing a checklist of routine tasks: checking links and image paths, validating HTML and CSS, and testing keyboard focus and mobile view. It includes focus styles and a status message with role=status.
+
+Concepts Used:
+Link checking, validation, accessibility (focus outline, role=status), responsive images, content updates
+
+How to Run:
+Open Practical_23.html in a web browser (keep the other files in this folder alongside it).
