@@ -1,0 +1,17 @@
+Practical No.: 20
+File: Practical_20.html
+
+Aim:
+To create the home page of a college website with a navigation menu linking to other pages.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A college home page with header, navigation links (index, about, courses, contact), a two-column Flexbox layout with an image and a news box, a courses section and a footer.
+
+Concepts Used:
+Multi-page navigation links, flexbox layout, image, internal CSS, semantic tags
+
+How to Run:
+Open Practical_20.html in a web browser (keep the other files in this folder alongside it).
